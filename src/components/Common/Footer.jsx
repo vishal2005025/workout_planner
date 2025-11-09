@@ -19,10 +19,10 @@ const Footer = () => {
 
           <div className="footer-col">
             <ul>
-              <li><a href="#">Consumer care</a></li>
-              <li><a href="#">Members</a></li>
-              <li><a href="#">Bodysync® partners</a></li>
-              
+              <li><Link to="/">Consumer care</Link></li>
+              <li><Link to="/">Members</Link></li>
+              <li><Link to="/">Bodysync® partners</Link></li>
+
             </ul>
           </div>
 
@@ -42,11 +42,11 @@ const Footer = () => {
         </div>
 
         <div className="footer-social">
-          <a href="#"><FaFacebookF /></a>
-          <a href="#"><FaInstagram /></a>
-          <a href="#"><FaTwitter /></a>
-          <a href="#"><FaPinterestP /></a>
-          <a href="#"><FaYoutube /></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="facebook"><FaFacebookF /></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="instagram"><FaInstagram /></a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="twitter"><FaTwitter /></a>
+          <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="pinterest"><FaPinterestP /></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="youtube"><FaYoutube /></a>
         </div>
       </div>
 
